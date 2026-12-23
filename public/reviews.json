@@ -1,6 +1,14 @@
 {
   "reviews": [
     {
+      "review_id": "google_1797955448",
+      "name": "Tobias",
+      "rating": 5,
+      "text": "Matthias hat unser Team fotografiert – und wir sind mit den Ergebnissen sehr zufrieden! Vielen Dank für die schönen Teamfotos und die tolle Zusammenarbeit. Wir empfehlen euch gerne weiter!",
+      "date": "2026-12-22",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ-FsKGOMMlSFNH27IaDTp1ywSz2RooohM1E8-msECjjVnXdA=s128-c0x00000000-cc-rp-mo-ba3"
+    },
+    {
       "review_id": "google_1796769111",
       "name": "Carmann",
       "rating": 5,
